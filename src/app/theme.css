@@ -1,0 +1,101 @@
+/* Pulse campus theme: warm paper page, white sidebar and cards, ink text,
+   the coral brand accent and bright subject colours. Loaded after the shared
+   light.css (which sets FitLife's navy and blue), so it replaces those. */
+
+html.pulse .sh, html.pulse .ov {
+  --bg: #F7F5F0; --side: #FFFFFF; --card: #FFFFFF; --row: #FAF8F4; --line: #ECE7DD; --line-2: #DDD6C8;
+  --text: #15181F; --mute: #6E6A62; --mute-2: #4C4A45; --track: #F0ECE4; --hover: #F6F2EA;
+  --paid: #15803D; --due: #D9480F; --info: #2563EB; --warn: #B45309; --wa: #16A34A;
+  --accent: #EA4B26; --accent-2: #D9480F;
+  color-scheme: light;
+}
+html.pulse body, html.pulse .boot { background: #F7F5F0; }
+html.pulse .brand { color: #15181F; }
+
+/* sidebar: white, coral marker on the open page */
+html.pulse .sh-side { border-right: 1px solid var(--line); color: var(--mute-2); }
+html.pulse .sh-link { color: var(--mute-2); }
+html.pulse .sh-link:hover { background: #F6F2EA; color: var(--text); }
+html.pulse .sh-link.on { background: #FFF1EB; color: #15181F; font-weight: 600; box-shadow: inset 3px 0 0 #EA4B26; }
+html.pulse .sh-link.on svg { color: #EA4B26; }
+html.pulse .sh-link em { background: #FFE4D9; color: #C2410C; }
+html.pulse .sh-me { border-top-color: var(--line); color: var(--text); }
+html.pulse .sh-me small { color: var(--mute); }
+html.pulse .sh-out { color: var(--mute); }
+html.pulse .sh-out:hover { background: #F6F2EA; color: var(--text); }
+@media (max-width: 900px) { html.pulse .sh-side { border-right: 0; border-top: 1px solid var(--line); } }
+
+/* buttons, chips and pills in the campus colours */
+html.pulse .btn.fill:hover { background: #D43F1E !important; }
+html.pulse .chip.on, html.pulse .seg button.on { background: #15181F; color: #fff; border-color: #15181F !important; }
+html.pulse .seg { background: #EFEAE1; }
+html.pulse .seg button { color: var(--mute-2); }
+html.pulse .search:focus-within { box-shadow: 0 0 0 3px rgba(234,75,38,.14); border-color: #F2A68F; }
+html.pulse .pill.due { background: #FFEDE5; color: #C2410C; }
+html.pulse .pill.info { background: #E0EAFF; color: #1D4ED8; }
+html.pulse .pill.mute { background: #F1EDE5; color: #5B5850; }
+html.pulse .stat.click:hover { background: #FFFDF9; border-color: #E5D9C6; }
+html.pulse .toast { background: #15181F; border-color: #2A2E38; }
+html.pulse .cb.on { background: #EA4B26 !important; border-color: #EA4B26 !important; }
+html.pulse .sh :focus-visible, html.pulse .ov :focus-visible { outline-color: #EA4B26; }
+
+/* demo strip */
+html.pulse .demobar { background: #FFFFFF; border-bottom-color: var(--line); color: var(--mute); }
+html.pulse .demobar a, html.pulse .demobar button { color: var(--mute-2); }
+html.pulse .demobar a:hover, html.pulse .demobar button:hover { color: var(--text); }
+html.pulse .demobar b, html.pulse .demobar .by { color: #D9480F; }
+
+/* pieces app.css drew for the dark theme */
+html.pulse .back:hover { color: var(--text) !important; }
+html.pulse .dots i { color: #fff; }
+html.pulse .dots .f { background: #EFEAE1; color: var(--mute); }
+html.pulse .dots .n { border-color: #D6CFC1; }
+html.pulse .tr.sel { background: #FFF6F1; }
+html.pulse .fc { color: #fff; }
+html.pulse .fc.free { background: #EFEAE1; color: var(--mute-2); }
+html.pulse .inline-select option { background: #fff; color: var(--text); }
+html.pulse .mark-in, html.pulse .scan-in input { background: #fff; }
+html.pulse .cam { background: #F1EDE5; }
+html.pulse .scan-res.ok { background: #E9F8EF; }
+html.pulse .scan-res.bad { background: #FFEDE5; }
+html.pulse .reg button.on { background: #E9F8EF !important; }
+html.pulse .pick > button.on, html.pulse .pick-list button.on { background: #FFF6F1 !important; }
+html.pulse .ag.live { box-shadow: inset 0 0 0 1px rgba(21,128,61,.35); }
+html.pulse .hbars > div, html.pulse .legend { color: var(--mute-2); }
+html.pulse .hbars b, html.pulse .legend b, html.pulse .donut-l b { color: var(--text); }
+
+/* sign-in */
+html.pulse .login { background: #F7F5F0; color: #15181F; }
+html.pulse .login p { color: #5B5850; }
+html.pulse .roles button { background: #fff; border-color: #E7E1D5; color: #15181F; }
+html.pulse .roles button:hover { border-color: #EA4B26; }
+html.pulse .roles small { color: #6E6A62; }
+html.pulse .roles button > svg:last-child { color: #A29C90; }
+html.pulse .login-foot a { color: #D9480F; }
+
+/* WhatsApp preview in the light chat look */
+html.pulse .wa-prev { background: #EFE7DD; border: 1px solid #E3D9CB; }
+html.pulse .wa-hd { color: #4C4A45; }
+html.pulse .bubble { background: #D9FDD3; color: #111B21; box-shadow: 0 1px 1px rgba(11,20,26,.08); }
+html.pulse .bubble .tm { color: #667781; }
+html.pulse .bubble .link { color: #027EB5; }
+
+/* bar above the portal, pay and receipt screens */
+.vw { min-height: 100dvh; display: flex; flex-direction: column; background: #F7F5F0; }
+.vw > .portal, .vw > .paypage, .vw > .receipt-wrap { flex: 1; min-height: 0; width: 100%; }
+.vbar { display: flex; align-items: center; gap: 16px; padding: 7px 16px; background: #fff; border-bottom: 1px solid #ECE7DD; font: 12.5px/1.4 'Archivo', system-ui, sans-serif; color: #5B5850; }
+.vbar-back { flex: none; display: inline-flex; align-items: center; gap: 6px; border: 0; cursor: pointer; background: #EA4B26; color: #fff; font: 600 12.5px 'Archivo'; padding: 7px 13px 7px 10px; border-radius: 8px; box-shadow: 0 3px 10px rgba(234,75,38,.22); }
+.vbar-back:hover { background: #D43F1E; }
+.vbar-what { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; }
+.vbar-what i { flex: none; width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; color: #fff; background: #15181F; }
+.vbar-what b { flex: none; color: #15181F; font-size: 13px; }
+@media (max-width: 720px) {
+  .vbar { flex-wrap: wrap; gap: 6px 10px; padding: 7px 12px; }
+  .vbar-what { flex-basis: 100%; align-items: flex-start; font-size: 12px; }
+  .vbar-what b { display: none; }
+}
+.vw > .portal { box-shadow: 0 0 0 1px #ECE7DD; }
+html.pulse .pt-bar .brand, html.pulse .pt-top .brand { color: #fff; }
+.roles .role-pick button { width: auto; display: inline-flex; padding: 5px 11px; border-radius: 99px; background: #fff; border: 1px solid #E1DACB; color: #4C4A45; font: 600 12px 'Archivo'; gap: 0; }
+.roles .role-pick button:hover { border-color: #EA4B26; }
+.roles .role-pick button.on { background: #15181F; color: #fff; border-color: #15181F; }

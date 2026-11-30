@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply online · Pulse Institute (demo)</title>
+  <meta name="description" content="Online admission form for Pulse Institute, a demo class management system.">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/site/site.css">
+</head>
+<body class="site">
+  <div class="strip">
+    <span><b>Pulse Institute</b> · Anuradhapura</span>
+    <a href="https://wa.me/94700000000">WhatsApp 070 000 0000</a>
+    <a class="demo" href="https://www.oreveon.com">Demo website by D. Kezara</a>
+  </div>
+  <header class="nav">
+    <a class="brand light" href="./"><i></i>Pulse</a>
+    <span class="sp"></span>
+    <a class="btn" href="./">Back to the website</a>
+  </header>
+  <main class="apply">
+    <form id="form" novalidate>
+      <h1>Apply online</h1>
+      <p class="lede">Takes about two minutes. The office confirms on WhatsApp within one working day and sends your index number.</p>
+
+      <fieldset>
+        <legend>Student</legend>
+        <label class="f wide">Full name<input name="name" required autocomplete="name" placeholder="e.g. Hirusha Bandara"></label>
+        <div class="f">Gender
+          <div class="seg-l"><label><input type="radio" name="gender" value="f" checked><span>Female</span></label><label><input type="radio" name="gender" value="m"><span>Male</span></label></div>
+        </div>
+        <div class="f">Grade
+          <div class="seg-l"><label><input type="radio" name="grade" value="Grade 8"><span>8</span></label><label><input type="radio" name="grade" value="Grade 9"><span>9</span></label><label><input type="radio" name="grade" value="Grade 10"><span>10</span></label><label><input type="radio" name="grade" value="Grade 11"><span>11</span></label><label><input type="radio" name="grade" value="Grade 12" checked><span>12</span></label><label><input type="radio" name="grade" value="Grade 13"><span>13</span></label></div>
+        </div>
+        <label class="f wide">School<input name="school" required placeholder="e.g. Central College, Anuradhapura"></label>
+        <label class="f">Student mobile (WhatsApp)<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Parent or guardian</legend>
+        <label class="f">Name<input name="gname" required></label>
+        <div class="f">Relation
+          <div class="seg-l"><label><input type="radio" name="grel" value="Mother" checked><span>Mother</span></label><label><input type="radio" name="grel" value="Father"><span>Father</span></label><label><input type="radio" name="grel" value="Guardian"><span>Guardian</span></label></div>
+        </div>
+        <label class="f">Mobile<input name="gphone" required inputmode="tel" placeholder="07X XXX XXXX"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Classes</legend>
+        <div id="class-pick" class="class-pick wide"></div>
+        <label class="f wide">Anything we should know? (optional)<textarea name="note" rows="2" placeholder="e.g. asking about a half card, can start next week"></textarea></label>
+      </fieldset>
+
+      <label class="consent"><input type="checkbox" name="consent" required>
+        <span>I agree that Pulse Institute keeps these details to manage classes, fees and results, and may contact us on WhatsApp or SMS. We don't share them with anyone else. You can ask us to delete them at any time.</span>
+      </label>
+      <p class="err" id="err" hidden></p>
+      <button class="btn fill big" type="submit">Send application</button>
+    </form>
+
+    <section id="done" class="done" hidden>
+      <span class="tick">✓</span>
+      <h1>Application sent</h1>
+      <p id="done-text"></p>
+      <div class="handoff">
+        <b>See it from the institute's side</b>
+        <p>Your application has just arrived in the owner dashboard. Open it to approve it and watch the welcome message go out.</p>
+        <a class="btn fill" href="app/#/admissions" target="_blank" rel="noopener">Open owner dashboard</a>
+      </div>
+      <a class="btn" href="./">Back to the website</a>
+    </section>
+  </main>
+  <script type="module" src="/src/site/apply.ts"></script>
+</body>
+</html>

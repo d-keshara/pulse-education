@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulse Institute · A/L &amp; O/L classes in Anuradhapura (demo)</title>
+  <meta name="description" content="Demo website for a class and institute management system: timetable, classes and fees, online admission, student login and online fee payment.">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"EducationalOrganization","name":"Pulse Institute (demo)","address":{"@type":"PostalAddress","streetAddress":"No. 00 Demo Road, New Town","addressLocality":"Anuradhapura","addressCountry":"LK"},"telephone":"+94250000000"}
+  </script>
+  <link rel="stylesheet" href="/src/site/site.css">
+</head>
+<body class="site">
+  <div class="strip">
+    <span><b>Pulse Institute</b> · Anuradhapura</span>
+    <a href="tel:0250000000">Office 025 000 0000</a>
+    <a href="https://wa.me/94700000000">WhatsApp 070 000 0000</a>
+    <span>Open daily 7 am – 8 pm</span>
+    <a class="demo" href="https://www.oreveon.com">Demo website by D. Kezara</a>
+  </div>
+  <header class="nav">
+    <a class="brand light" href="./"><i></i>Pulse</a>
+    <nav>
+      <a href="#timetable">Timetable</a><a href="#classes">Classes &amp; fees</a><a href="#teachers">Teachers</a><a href="#how">How it works</a><a href="#visit">Visit</a>
+    </nav>
+    <span class="sp"></span>
+    <a class="btn ghost-m" href="app/">Student login</a>
+    <a class="btn fill" href="apply.html">Apply online</a>
+  </header>
+
+  <main>
+    <section class="hero" id="timetable">
+      <div class="hero-copy">
+        <span class="eyebrow">A/L · O/L · Grade 6–11 · Sinhala &amp; English medium</span>
+        <h1>Classes that<br>keep you <em>on track.</em></h1>
+        <p class="lede">Theory, revision and paper classes with Anuradhapura's subject teachers. Apply online, pay fees from your phone and watch missed lessons the same night.</p>
+        <div class="cta"><a class="btn fill" href="apply.html">Apply online</a><a class="btn" href="#classes">See classes and fees</a></div>
+        <div class="facts" id="facts"></div>
+      </div>
+      <div class="board">
+        <div class="board-h"><b>This week</b><span id="week"></span></div>
+        <div class="filters" id="filters"></div>
+        <div class="tt" id="tt"></div>
+        <div class="tt-m" id="ttm"></div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="classes">
+      <div class="block-h"><h2>Classes and monthly fees</h2><p>Fees are paid monthly at the office or online. Half and free cards are available on request.</p></div>
+      <div id="class-list"></div>
+    </section>
+
+    <section class="block reveal" id="teachers">
+      <div class="block-h"><h2>Teachers</h2><p>Sample teachers for this demo.</p></div>
+      <div class="teachers" id="teacher-list"></div>
+    </section>
+
+    <section class="block how reveal" id="how">
+      <div class="block-h"><h2>How it works</h2></div>
+      <ol class="steps">
+        <li><b>Apply online</b><span>Fill the form in two minutes. Choose your classes.</span></li>
+        <li><b>We confirm on WhatsApp</b><span>The office checks seats and sends your index number.</span></li>
+        <li><b>Get your class card</b><span>A QR card on your phone marks attendance at the door.</span></li>
+        <li><b>Pay and catch up from home</b><span>Pay fees online and watch recordings of each paid month.</span></li>
+      </ol>
+    </section>
+
+    <section class="block visit reveal" id="visit">
+      <div class="visit-card">
+        <h2>Visit the institute</h2>
+        <p>No. 00 Demo Road, New Town, Anuradhapura</p>
+        <dl>
+          <dt>Office</dt><dd><a href="tel:0250000000">025 000 0000</a></dd>
+          <dt>WhatsApp</dt><dd><a href="https://wa.me/94700000000">070 000 0000</a></dd>
+          <dt>Hours</dt><dd>Open daily, 7 am – 8 pm</dd>
+        </dl>
+        <div class="cta"><a class="btn fill" href="https://wa.me/94700000000">Message on WhatsApp</a><a class="btn light" href="app/#/pay/">Pay fees online</a></div>
+      </div>
+      <iframe class="map" title="Map of New Town, Anuradhapura" loading="lazy"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=80.392%2C8.303%2C80.418%2C8.322&amp;layer=mapnik&amp;marker=8.3125%2C80.4045"></iframe>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="brand light"><i></i>Pulse</span>
+    <span>Pulse is a demo of a class and institute management system: website, admissions, fees, attendance, lessons and results. Names, numbers and the address are samples.</span>
+    <a href="https://www.oreveon.com">Built by D. Kezara · Oreveon Technologies</a>
+  </footer>
+  <script type="module" src="/src/site/home.ts"></script>
+</body>
+</html>
