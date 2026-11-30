@@ -24,8 +24,8 @@ with sync_playwright() as p:
 
     # public home
     page.goto(BASE + '/')
-    page.wait_for_selector('.cls')
-    step('home renders timetable', page.locator('.cls').count() > 5, f"{page.locator('.cls').count()} blocks")
+    page.wait_for_selector('.tg-c')
+    step('home renders timetable', page.locator('.tg-c').count() > 5, f"{page.locator('.tg-c').count()} blocks")
     shot(page, '01-home')
     page.locator('#classes').scroll_into_view_if_needed(); shot(page, '02-home-classes')
 

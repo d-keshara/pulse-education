@@ -26,21 +26,21 @@ export const contact = {
   maker: { name: 'D. Kezara', site: 'https://www.oreveon.com' },
 };
 
-/** One colour per subject, used in the timetable, avatars and charts. */
+/** One colour per subject (muted stationery tones), used in the timetable, avatars and charts. */
 export const subjectColor: Record<string, string> = {
-  Physics: '#2F6FEB',
-  Chemistry: '#0E9F6E',
-  'Combined Maths': '#7C3AED',
-  Biology: '#C2410C',
-  ICT: '#0891B2',
-  Accounting: '#B45309',
-  English: '#DB2777',
-  Maths: '#6D28D9',
-  Science: '#15803D',
+  Physics: '#3B6EA5',
+  Chemistry: '#2E8466',
+  'Combined Maths': '#6A4E9C',
+  Biology: '#B0543A',
+  ICT: '#2A8597',
+  Accounting: '#A0761C',
+  English: '#AD4670',
+  Maths: '#55599F',
+  Science: '#5A8636',
 };
 
 export const colorFor = (subject: string) => subjectColor[subject] ?? '#64748B';
 
-const avatarColors = ['#2F6FEB', '#0E9F6E', '#7C3AED', '#C2410C', '#0891B2', '#DB2777', '#B45309', '#15803D', '#4F46E5', '#BE123C'];
+const avatarColors = ['#3B6EA5', '#2E8466', '#6A4E9C', '#B0543A', '#2A8597', '#AD4670', '#A0761C', '#5A8636', '#55599F', '#A33F3F'];
 export const avatarColor = (id: string) =>
   avatarColors[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % avatarColors.length]!;
