@@ -1,4 +1,4 @@
-// Public pay page: the link in WhatsApp reminders (pulse.oreveon.com/pay/PL-0098).
+// Public pay page: the link in WhatsApp reminders (pulse.dkezara.com/pay/PL-0098).
 // No login: the index number shows only the first name and what is due.
 
 import { useState } from 'react';
@@ -36,7 +36,7 @@ export function PayPage({ indexNo }: { indexNo: string }) {
             </>
           ) : <p className="pp-who">Nothing to pay for {s.name.split(' ')[0]}. All fees are paid.</p>
         ) : code.trim().length >= 4 ? <p className="pp-who">No student with that index number.</p> : <p className="pp-who">Enter the index number on the class card.</p>}
-        <p className="pp-note">Demo payment page by <a href="https://www.oreveon.com">D. Kezara</a>. No card is charged.</p>
+        <p className="pp-note">Demo payment page by <a href="https://dkezara.com">D Kezara</a>. No card is charged.</p>
       </div>
       {paying && s && (
         <Checkout studentId={s.id} feeIds={open.map(b => b.fee.id)} amount={total} onClose={() => setPaying(false)}

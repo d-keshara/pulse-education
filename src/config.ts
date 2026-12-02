@@ -1,5 +1,5 @@
 // Pulse brand and demo facts. Contact details are demo placeholders shared
-// with the other Oreveon demos.
+// with the other D Kezara demos.
 
 import type { InstituteSettings } from '@demo/data';
 import { rupees } from '@demo/engine-membership';
@@ -8,7 +8,7 @@ export const STORE_KEY = 'pulse.demo';
 export const STORE_VERSION = 2;
 
 export const institute: InstituteSettings = {
-  brand: { name: 'Pulse Institute', short: 'Pulse', site: 'pulse.oreveon.com', phone: '070 000 0000' },
+  brand: { name: 'Pulse Institute', short: 'Pulse', site: 'pulse.dkezara.com', phone: '070 000 0000' },
   receiptPrefix: 'PL',
   indexPrefix: 'PL',
   address: 'No. 00 Demo Road, New Town, Anuradhapura',
@@ -23,7 +23,7 @@ export const contact = {
   office: '025 000 0000',
   whatsapp: '070 000 0000',
   whatsappIntl: '94700000000',
-  maker: { name: 'D. Kezara', site: 'https://www.oreveon.com' },
+  maker: { name: 'D Kezara', site: 'https://dkezara.com' },
 };
 
 /** One colour per subject (muted stationery tones), used in the timetable, avatars and charts. */

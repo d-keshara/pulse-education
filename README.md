@@ -1,7 +1,7 @@
 # Pulse Institute — class & tuition institute system demo
 
 A demo website and management system for a multi-teacher class institute in Anuradhapura: public site with the weekly timetable, online admissions, monthly fees, attendance, lessons and results.
-Built by D. Kezara (Oreveon Technologies). Pulse Institute is not a real business; names, numbers and address are samples.
+Built by D Kezara (https://dkezara.com). Pulse Institute is not a real business; names, numbers and address are samples.
 
 ## What's inside
 - **Public website** — this week's timetable by batch, classes and monthly fees, teachers, how it works, map.
